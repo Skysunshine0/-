@@ -1,0 +1,26 @@
+# Dependencies & build
+node_modules/
+web/dist/
+.env
+.env.local
+.env.*.local
+*.log
+
+# PocketBase binary & runtime data (NEVER commit secrets or DB)
+server/pocketbase
+server/pocketbase.exe
+server/pb_data/
+server/LICENSE.md
+server/CHANGELOG.md
+
+# Server deployment & ops configs (keep local only)
+deploy/
+PLAN.md
+
+# Local backups, certs & OS files
+backups/
+*.zip
+*.pem
+*.key
+.DS_Store
+Thumbs.db
